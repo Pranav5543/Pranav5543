@@ -1,32 +1,39 @@
 # Pranav Nuthi
 
-**Software Engineer | AI & Backend Systems**
+**Software Engineer | AI Agents & Backend Systems**
 
-I build Python-based backend systems, AI agents, and full-stack applications. My work focuses on turning LLM workflows into practical products with clear APIs, reliable tool execution, and testable behaviour.
+I build AI-powered applications and backend systems, with a focus on reliable agent workflows, API design, and practical automation.
 
-- **Core:** Python, FastAPI, JavaScript, React, Node.js, Express
-- **AI:** LLM APIs, LangChain, LangGraph, RAG, AI agents, prompt engineering, tool/function calling
-- **Backend & data:** REST APIs, SQL, MongoDB, SQLite, PostgreSQL
-- **Tools:** Git, Docker, GitHub Actions, Postman
+- **Languages & backend:** Python, JavaScript, FastAPI, Node.js, Express, REST APIs
+- **Applied AI:** LLM APIs, LangChain, LangGraph, RAG, tool calling, prompt engineering
+- **Frontend & data:** React, Next.js, SQL, PostgreSQL, MongoDB, SQLite
+- **Engineering tools:** Git, Docker, GitHub Actions, Postman, pytest
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [CodeVerify Agent](https://github.com/Pranav5543/CodeVerify-Agent) | AI code reviewer that attempts to prove findings with failing tests, applies fixes, and verifies the result against tests. | Python, FastAPI, LLMs, pytest, Next.js |
-| [SkillPass](https://github.com/Pranav5543/SkillPass-Hackthon) | Certificate issuance and verification platform with signed credentials, approval workflows, event-driven processing, and resilience tests. | Python, APIs, Redis, Docker |
-| [AI Collections Voice Agent](https://github.com/Pranav5543/Ai_voice_agent) | Voice-agent prototype for customer verification, repayment conversations, payment-link workflows, and human escalation. | Vapi, Node.js, Express, webhooks |
-| [AI Wiki Quiz Generator](https://github.com/Pranav5543/AI-Wiki-Quiz-Generator) | Generates quizzes from Wikipedia articles, with quiz history and scoring. | Python, FastAPI, LangChain, React, SQLite |
-| [KnowledgeForge](https://github.com/Pranav5543/KnowledgeForge-Semantic-Knowledge-Retrieval-LLM-Fine-Tuning) | Explores hierarchical document retrieval and LoRA-based fine-tuning workflows. | Python, Sentence Transformers, PEFT, Gradio |
-| [Food-Del](https://github.com/Pranav5543/food-del) | Full-stack food ordering application with authentication, cart, and order workflows. | React, Node.js, Express, MongoDB |
+### 1. [AI Voice Agent](https://github.com/Pranav5543/Ai_voice_agent)
+A voice-agent prototype for customer verification and loan-repayment conversations, with backend tools for account lookup, promise-to-pay capture, payment-link workflows, escalation, and call disposition.
 
-## What I’m interested in
+**Stack:** Vapi, GPT-4o, Deepgram, ElevenLabs, Node.js, Express, webhooks, function calling.
 
-Backend engineering, applied AI, agentic workflows, retrieval systems, developer tools, and building reliable products.
+### 2. [CodeVerify Agent](https://github.com/Pranav5543/CodeVerify-Agent)
+An AI code-review and repair workflow that aims to prove findings with failing tests, propose a patch, and verify the fix against the reproducing test and the repository's existing tests.
+
+**Stack:** Python, FastAPI, LLMs, pytest, tree-sitter, Next.js.
+
+## Additional projects
+
+- [SkillPass](https://github.com/Pranav5543/SkillPass-Hackthon) — Hackathon project exploring certificate issuance and verification, signed credentials, approval workflows, event-driven processing, and resilience.
+- [AI Wiki Quiz Generator](https://github.com/Pranav5543/AI-Wiki-Quiz-Generator) — Generates quizzes from Wikipedia articles with scoring and quiz history.
+- [KnowledgeForge](https://github.com/Pranav5543/KnowledgeForge-Semantic-Knowledge-Retrieval-LLM-Fine-Tuning) — Explores hierarchical document retrieval and LoRA-based fine-tuning workflows.
+- [Food-Del](https://github.com/Pranav5543/food-del) — Full-stack food-ordering application with authentication, cart, and order workflows.
+
+## Interests
+
+Applied AI, voice agents, agentic workflows, backend engineering, retrieval systems, and developer tools.
 
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/pranav235/)
 - [Portfolio](https://nuthi-portfolio.netlify.app)
 - [Email](mailto:nuthipranav@gmail.com)
-
