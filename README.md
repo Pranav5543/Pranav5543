@@ -9,6 +9,10 @@ I build AI-powered applications and backend systems, with a focus on reliable ag
 - **Frontend & data:** React, Next.js, SQL, PostgreSQL, MongoDB, SQLite
 - **Engineering tools:** Git, Docker, GitHub Actions, Postman, pytest
 
+## Open Source
+
+- **[LiteLLM](https://github.com/BerriAI/litellm)** — Co-authored a merged bug fix that stops disabled MCP tools from being listed ([commit](https://github.com/BerriAI/litellm/commit/5f518c1f23a0bcf0dea9ecbc54dea93b7ab774f6)).
+
 ## Featured projects
 
 ### 1. [AI Voice Agent](https://github.com/Pranav5543/Ai_voice_agent)
