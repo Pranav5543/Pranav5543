@@ -11,6 +11,7 @@ I build AI-powered applications and backend systems, with a focus on reliable ag
 
 ## Open Source
 
+- **[Reflex](https://github.com/reflex-dev/reflex)** — Authored a merged build fix that stops source builds from using outdated dependency versions, with tests ([PR #8492](https://github.com/reflex-dev/reflex/pull/8492)).
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — Co-authored a merged bug fix that stops disabled MCP tools from being listed ([commit](https://github.com/BerriAI/litellm/commit/5f518c1f23a0bcf0dea9ecbc54dea93b7ab774f6)).
 
 ## Featured projects
